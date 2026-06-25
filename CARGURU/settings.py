@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-pxv^-fbrvr*q8a36g8!)q1rm47*s-lhpe(lfkzbv@)yh_vt$!&
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["*"]
 
 
 # Application definition
@@ -76,12 +76,8 @@ WSGI_APPLICATION = 'CARGURU.wsgi.application'
 
 DATABASES = {
     'default': {
-         'ENGINE': 'django.db.backends.mysql',  
-        'NAME': 'djangopro',  
-        'USER':'root',  
-        'PASSWORD':'Pinku@2001',  
-        'HOST':'localhost',  
-        'PORT':'3306'
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': 'mydatabase',
     }
 }
 
